@@ -1,16 +1,16 @@
 {
-    "derniere_mise_a_jour": "2026-11-28 12:41:16 UTC",
+    "derniere_mise_a_jour": "2026-11-29 12:55:44 UTC",
     "donnees": {
         "USA": {
             "points": 36047,
             "joueurs": 98
         },
         "ITA": {
-            "points": 27737,
+            "points": 27773,
             "joueurs": 82
         },
         "FRA": {
-            "points": 23535,
+            "points": 23546,
             "joueurs": 80
         },
         "ESP": {
@@ -22,7 +22,7 @@
             "joueurs": 46
         },
         "ARG": {
-            "points": 15879,
+            "points": 15901,
             "joueurs": 46
         },
         "RUS": {
@@ -30,7 +30,7 @@
             "joueurs": 27
         },
         "AUS": {
-            "points": 10866,
+            "points": 10897,
             "joueurs": 41
         },
         "CZE": {
@@ -50,7 +50,7 @@
             "joueurs": 17
         },
         "BRA": {
-            "points": 4915,
+            "points": 4937,
             "joueurs": 29
         },
         "CAN": {
@@ -58,7 +58,7 @@
             "joueurs": 11
         },
         "JPN": {
-            "points": 4672,
+            "points": 4703,
             "joueurs": 40
         },
         "NED": {
@@ -130,7 +130,7 @@
             "joueurs": 16
         },
         "UKR": {
-            "points": 1175,
+            "points": 1200,
             "joueurs": 12
         },
         "IND": {
@@ -181,6 +181,10 @@
             "points": 692,
             "joueurs": 1
         },
+        "TUR": {
+            "points": 676,
+            "joueurs": 7
+        },
         "LTU": {
             "points": 674,
             "joueurs": 2
@@ -189,12 +193,8 @@
             "points": 664,
             "joueurs": 4
         },
-        "TUR": {
-            "points": 651,
-            "joueurs": 7
-        },
         "MEX": {
-            "points": 621,
+            "points": 632,
             "joueurs": 7
         },
         "URU": {
