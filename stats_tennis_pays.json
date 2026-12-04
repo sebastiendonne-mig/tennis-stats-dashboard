@@ -1,32 +1,32 @@
 {
-    "derniere_mise_a_jour": "2026-12-03 03:25:21 UTC",
+    "derniere_mise_a_jour": "2026-12-04 04:57:18 UTC",
     "donnees": {
         "USA": {
-            "points": 36069,
+            "points": 36073,
             "joueurs": 98
         },
         "ITA": {
-            "points": 27828,
+            "points": 27834,
             "joueurs": 83
         },
         "FRA": {
-            "points": 23545,
+            "points": 23549,
             "joueurs": 81
         },
         "ESP": {
-            "points": 22908,
+            "points": 22912,
             "joueurs": 50
         },
         "GER": {
-            "points": 17065,
+            "points": 17073,
             "joueurs": 46
         },
         "ARG": {
-            "points": 15925,
+            "points": 15955,
             "joueurs": 45
         },
         "RUS": {
-            "points": 11648,
+            "points": 11652,
             "joueurs": 27
         },
         "AUS": {
@@ -34,11 +34,11 @@
             "joueurs": 41
         },
         "CZE": {
-            "points": 9428,
+            "points": 9436,
             "joueurs": 24
         },
         "GBR": {
-            "points": 9051,
+            "points": 9055,
             "joueurs": 39
         },
         "SRB": {
@@ -66,7 +66,7 @@
             "joueurs": 19
         },
         "SUI": {
-            "points": 3509,
+            "points": 3513,
             "joueurs": 17
         },
         "POR": {
@@ -94,20 +94,20 @@
             "joueurs": 13
         },
         "CHI": {
-            "points": 2533,
+            "points": 2539,
             "joueurs": 10
         },
         "AUT": {
             "points": 2202,
             "joueurs": 11
         },
+        "HUN": {
+            "points": 2135,
+            "joueurs": 9
+        },
         "PER": {
             "points": 2131,
             "joueurs": 5
-        },
-        "HUN": {
-            "points": 2131,
-            "joueurs": 9
         },
         "GRE": {
             "points": 2080,
@@ -126,7 +126,7 @@
             "joueurs": 7
         },
         "ROU": {
-            "points": 1243,
+            "points": 1249,
             "joueurs": 15
         },
         "UKR": {
@@ -174,7 +174,7 @@
             "joueurs": 3
         },
         "SWE": {
-            "points": 750,
+            "points": 754,
             "joueurs": 10
         },
         "HKG": {
