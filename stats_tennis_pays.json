@@ -1,20 +1,20 @@
 {
-    "derniere_mise_a_jour": "2026-12-04 04:57:18 UTC",
+    "derniere_mise_a_jour": "2026-12-05 12:54:56 UTC",
     "donnees": {
         "USA": {
-            "points": 36073,
+            "points": 36093,
             "joueurs": 98
         },
         "ITA": {
-            "points": 27834,
+            "points": 27838,
             "joueurs": 83
         },
         "FRA": {
-            "points": 23549,
+            "points": 23579,
             "joueurs": 81
         },
         "ESP": {
-            "points": 22912,
+            "points": 22917,
             "joueurs": 50
         },
         "GER": {
@@ -22,11 +22,11 @@
             "joueurs": 46
         },
         "ARG": {
-            "points": 15955,
+            "points": 16015,
             "joueurs": 45
         },
         "RUS": {
-            "points": 11652,
+            "points": 11669,
             "joueurs": 27
         },
         "AUS": {
@@ -34,12 +34,12 @@
             "joueurs": 41
         },
         "CZE": {
-            "points": 9436,
-            "joueurs": 24
+            "points": 9416,
+            "joueurs": 23
         },
         "GBR": {
-            "points": 9055,
-            "joueurs": 39
+            "points": 9096,
+            "joueurs": 40
         },
         "SRB": {
             "points": 5811,
@@ -50,7 +50,7 @@
             "joueurs": 16
         },
         "BRA": {
-            "points": 4980,
+            "points": 4990,
             "joueurs": 29
         },
         "CAN": {
@@ -62,11 +62,11 @@
             "joueurs": 40
         },
         "NED": {
-            "points": 4385,
+            "points": 4395,
             "joueurs": 19
         },
         "SUI": {
-            "points": 3513,
+            "points": 3519,
             "joueurs": 17
         },
         "POR": {
@@ -98,11 +98,11 @@
             "joueurs": 10
         },
         "AUT": {
-            "points": 2202,
+            "points": 2219,
             "joueurs": 11
         },
         "HUN": {
-            "points": 2135,
+            "points": 2141,
             "joueurs": 9
         },
         "PER": {
@@ -110,7 +110,7 @@
             "joueurs": 5
         },
         "GRE": {
-            "points": 2080,
+            "points": 2084,
             "joueurs": 6
         },
         "MON": {
@@ -118,7 +118,7 @@
             "joueurs": 2
         },
         "BUL": {
-            "points": 1345,
+            "points": 1351,
             "joueurs": 12
         },
         "SVK": {
@@ -130,7 +130,7 @@
             "joueurs": 15
         },
         "UKR": {
-            "points": 1209,
+            "points": 1213,
             "joueurs": 12
         },
         "IND": {
@@ -142,7 +142,7 @@
             "joueurs": 10
         },
         "RSA": {
-            "points": 969,
+            "points": 973,
             "joueurs": 5
         },
         "BOL": {
@@ -174,7 +174,7 @@
             "joueurs": 3
         },
         "SWE": {
-            "points": 754,
+            "points": 760,
             "joueurs": 10
         },
         "HKG": {
@@ -201,13 +201,13 @@
             "points": 479,
             "joueurs": 3
         },
+        "SLO": {
+            "points": 458,
+            "joueurs": 6
+        },
         "BLR": {
             "points": 448,
             "joueurs": 5
-        },
-        "SLO": {
-            "points": 441,
-            "joueurs": 6
         },
         "TUN": {
             "points": 438,
@@ -230,7 +230,7 @@
             "joueurs": 5
         },
         "UZB": {
-            "points": 290,
+            "points": 300,
             "joueurs": 3
         },
         "JOR": {
