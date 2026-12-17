@@ -1,12 +1,12 @@
 {
-    "derniere_mise_a_jour": "2026-12-16 15:02:36 UTC",
+    "derniere_mise_a_jour": "2026-12-17 10:45:13 UTC",
     "donnees": {
         "USA": {
             "points": 36186,
             "joueurs": 99
         },
         "ITA": {
-            "points": 27957,
+            "points": 27961,
             "joueurs": 82
         },
         "FRA": {
@@ -14,7 +14,7 @@
             "joueurs": 82
         },
         "ESP": {
-            "points": 23035,
+            "points": 23037,
             "joueurs": 50
         },
         "GER": {
@@ -22,7 +22,7 @@
             "joueurs": 46
         },
         "ARG": {
-            "points": 16308,
+            "points": 16327,
             "joueurs": 46
         },
         "RUS": {
@@ -42,7 +42,7 @@
             "joueurs": 39
         },
         "SRB": {
-            "points": 5823,
+            "points": 5827,
             "joueurs": 11
         },
         "BEL": {
@@ -50,7 +50,7 @@
             "joueurs": 16
         },
         "BRA": {
-            "points": 5193,
+            "points": 5201,
             "joueurs": 32
         },
         "CAN": {
@@ -58,7 +58,7 @@
             "joueurs": 12
         },
         "JPN": {
-            "points": 4725,
+            "points": 4733,
             "joueurs": 39
         },
         "NED": {
@@ -90,7 +90,7 @@
             "joueurs": 9
         },
         "CHN": {
-            "points": 2561,
+            "points": 2565,
             "joueurs": 12
         },
         "CHI": {
@@ -178,7 +178,7 @@
             "joueurs": 10
         },
         "MEX": {
-            "points": 717,
+            "points": 721,
             "joueurs": 6
         },
         "TUR": {
